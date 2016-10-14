@@ -1,0 +1,5 @@
+So far, we have made a regular meeting time with each other and with the clients, we have set up our Git repo, as well as an IRC channel for communication. All members of the group selected this project as their first choice, so the motivation and excitement have been positive factors. We all get along well. 
+
+After the problem statement is finished, we will be exploring the OSVR framework and using a laptop and headset provided by the client to create a small OpenGL demo. This will give us some insight into how exactly the OSVR framework interacts with the headset and the limitations that may arise from OpenGL.
+
+Overall, I've very excited to get to work on this project. There are some questions about the limitations of CloudCompare, but if we do hit those limitations, the client also has worked on another point cloud software that we would use instead. 
