@@ -5,3 +5,5 @@ We are very fortunate as the developer of the open source software Cloud Compare
 In addition to cloud compare we talked about OSVR, which is the Open Source Virtual Reality headset. This is the headset we will be using to view the virtual environments. Our goal is to get cloud compare viewable in OSVR as if we can get it working in OSVR it should theoretically be compatible with any other VR headset, such as the VIVE or the Oculus.
 
 Our first goal is to get familiar with the OSVR. If we can get something premade working in the OSVR that would be fantastic. From there we will work to create something unique in OpenGL and get that rendered. From there we will work to be familiar with cloud compare and there the future. 
+
+-Joshua Bowen
