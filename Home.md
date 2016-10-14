@@ -1,6 +1,6 @@
 # Lidar Point Clouds in Virtual Reality
 
-## Weekly Blog Posters 
+## Weekly Blog Posts 
 
 ### Fall Term
 
