@@ -1,7 +1,7 @@
-### Lidar Point Clouds in Virtual Reality
+# Lidar Point Clouds in Virtual Reality
 
 ## Weekly Blog Posters 
 
-# Fall Term
+### Fall Term
 
 Week 3
