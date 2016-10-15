@@ -4,4 +4,4 @@
 
 ### Fall Term
 
-[Week 3](https://github.com/fahlmant/cs-senior-project/wiki/Fall:-Week-3)
+Week 3: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall:-Week-3)
