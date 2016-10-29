@@ -1,0 +1,3 @@
+Next week we plan to finish up the requirements document before Thursday to allow enough time for O'Banion and the others to sign it before we turn it in. If possible, we also need to set aside enough time to become more familiar with OSVR and the headset we have been provided with. 
+
+We met with O'Banion this week to sort out an overarching schedule of deliverables that we hope to stick to if all goes as planned. Much depends on whether the existing software can be adapted enough to be of use. If not, there are other solutions we could turn to, but only at last resort.
