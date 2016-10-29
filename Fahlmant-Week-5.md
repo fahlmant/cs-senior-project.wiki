@@ -1,0 +1,3 @@
+This week we finished up the Problem Statement document and worked on the draft of the Requirements document. Our client meeting consisted of discussing these documents, as well as attempting to set up the OSVR headset on the test laptop. However this didn't work yet, and our client said he would spend some time on it this week.
+
+We still have not been able to dive into the OpenGL OBJ viewer yet with the writting of the documents. This is our first develierable and our goal is to have it done by the end of Fall term. I plan to work on this test for OSVR along with revising the requirements document. 
