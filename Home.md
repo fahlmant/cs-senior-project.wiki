@@ -8,4 +8,4 @@ Week 3: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-
 
 Week 4: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-4-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-4-bowenjos). [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-4-Fahlman).
 
-Week 5: 
+Week 5: [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-5)
