@@ -1,0 +1,5 @@
+We decided upon roles for the Technology Review this week. I was assigned to review our point-cloud visualization software, CloudCompare. We have found two viable alternatives to this, a WebGL solution called Potree viewer and the Linux only software that runs on the current setup. I will poke through the documentation for each over the weekend and write up a compare/contrast piece. 
+
+Next week we should start work on the Design Document, as that could take a while to complete. We will need time to get used to the IEEE std 1016-2009. Since this is a much longer standard we will have to review it to decide which bits are relevant to our current project.
+
+We have had some problems with our OSVR headset. It seems that the camera drivers are acting up and causing crashes. This is a minor concern, and it will be addressed as soon as we have some free time from our other assignments.
