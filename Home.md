@@ -12,4 +12,4 @@ Week 5: [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-W
 
 Week 6: [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-6), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-6-bowenjos), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-6-pucketta).
 
-Week 7: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-bowenjos),
+Week 7: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-7)
