@@ -1,0 +1,3 @@
+This week we discussed the rest of the assignments with our client, and divided up the technologies for the tech review. All of my pieces are software components. The tech review is almost done on my end, and once the other two group members are done, I will prepare the final document.
+
+We have a start on the OSVR viewer software that is due for us by the end of the term, and this week we will also work on the poster, and also start on the final document. 
