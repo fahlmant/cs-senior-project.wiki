@@ -1,0 +1,5 @@
+We have started work on the Design Document this week. We currently have a rough outline of all relevant section headers that we put together during class time (class was cancelled). I have spent some time trying to get our IR positional tracking camera working, and have confirmed that the hardware is working perfectly. The tracking software may be the issue, as the calibration tool cannot complete calibration without crashing. 
+
+The next week will be spent putting together the Design Document and planning for the final presentation/progress report. I also want to put in some more troubleshooting time, if I can shave off some hours to spend in the Geomantics Lab. In future (over Winter break). I plan to buy an HDK 1.4 for myself and become more familiar with the tech.
+
+Aside from the aforementioned tracking issue, we have had no problems with the project this week.
