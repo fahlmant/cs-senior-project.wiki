@@ -1,0 +1,5 @@
+Our client is still in New Zealand this week, but we have been busy in his absence. The Design Document took up most of the week, though the actual writing was mostly done in a day. The IEEE std 1016 documentation took far longer to interpret than we thought it would. Much of it was described recursively, with the explanation of the explanation being itself explaining its own explanation. Nonetheless, we finished up by Friday.
+
+Over this final weekend we will finish up the Progress Report (I've already begun) and create some PowerPoint slides for our presentations. We plan to meet on Monday and spend a few hours recording to finish off the term. I've already discussed my own plans for the Winter Break in last week's post, and I hope to coordinate with my group members to get a solid start on the next term.
+
+No problems to report. With any luck, this will still be the case once we actually start on the project.
