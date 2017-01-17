@@ -1,0 +1,1 @@
+This week, we met with our client and talked about where to go from here. We will spend some day during week 2 setting up the OSVR Headsets and development environment. We are also working on a small visualization program that we can use the headset for to learn about the OSVR framework. The next step is to actually start writing the code. 
