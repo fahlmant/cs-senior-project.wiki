@@ -1,0 +1,5 @@
+This week we met to discuss our plans for the term. In this meeting we established that the Wednesday of the next week we would be attempting to set up Adams personal VR system. This would allow us to work on the project outside of the lab. 
+
+This week I also began work and researching how to produce VR content. Unfortunately it wasn't as easy to get working in OpenGL as I would like and I think the project is going to require some additional libraries to get fully fleshed out. I did find a demo that I can hopefully get working, but I'm going to need to spend some serious hours in the next week on the grindstone trying to get something of my own creation working. If I can afford the time Tuesday I'll hopefully get something presentable for Wednesday, but I'm not feeling too confident. At worst I can try and get the demo I found in my researching working. While not my own creation it would still be something.
+
+-Joshua Bowen.
