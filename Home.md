@@ -22,4 +22,4 @@ Week 10: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Wee
 
 ### Winter Term
 
-Week 1: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-pucketta), 
+Week 1: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-pucketta), [fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-Fahlmant)
