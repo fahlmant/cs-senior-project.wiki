@@ -1,0 +1,3 @@
+This week, we met with our client and spent some time setting up our hardware so that development and testing will be ready to go in the future. Adam now has his own OSVR heasdset, and our client has one as well. Josh took some time to look at examples for VR programming, and I dived into the CloudCompare source code to learn about its structure and where we will integrate the actual code.
+
+This week, we will spend time setting up our development environment and actually starting development. 
