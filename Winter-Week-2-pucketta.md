@@ -1,0 +1,5 @@
+This week I met with a number of interested people in CS 352 (Intro to Usability Engineering) and we have agreed that the design for the UI component of Noctilucent VR shall be our final project this term. I have spoken with Matt and we are in the process of setting up a time to demo the current setup to them, and then we will begin work in earnest. 
+
+Next week our meeting should be focused on where we should begin work, and how we are going to plan our deliverables to jive with the CS 352 group. 
+
+We are concerned about the feasibility of CloudCompare as our point-cloud viewing software. While we have learned that support for octree file structures has been added, the "second pass" used to fill in the image cannot be drawn to the sreen fast enough to compensate for the constant motion of a Head-Mounted Display. There are tricks we can use to fix this, but we shall see what can be done. 
