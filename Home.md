@@ -24,4 +24,4 @@ Week 10: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Wee
 
 Week 1: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-pucketta), [fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-Fahlmant), [bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-bowenjos).
 
-Week 2: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-pucketta),
+Week 2: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-Fahlmant)
