@@ -1,0 +1,3 @@
+This week we established what our absolutely next steps were. As it turns out, within the code for OSVR there exists and example OpenGL file. Using this cod we can get our own example running. Matt O'Banion already has an existing OpenGL point cloud viewer. The point cloud viewer is relatively small scale, but we can still combine this with the OSVR OpenGL example to hopefully get something running that will allow us to view clouds in VR. Once we have that the goal is then to update the viewer to show more points and then finally somehow get this technology to work inside of cloud compare.
+
+-Joshua Bowen
