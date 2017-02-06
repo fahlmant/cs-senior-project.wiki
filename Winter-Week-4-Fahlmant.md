@@ -1,0 +1,1 @@
+This week we spent time getting something to work with our VR headset, from code to executable. It's difficult to find documentation for each project, but we have made some good progress and by the end of this upcoming week I expect us to have something working. 
