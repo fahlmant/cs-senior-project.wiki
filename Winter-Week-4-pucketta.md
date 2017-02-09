@@ -1,0 +1,1 @@
+This week was spent trying to render a cube in VR using existing example code. Once we accomplish this, we hope to merge a simple point-cloud viewing program with this code and try to expand from there. 
