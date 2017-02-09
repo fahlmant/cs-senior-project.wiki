@@ -1,0 +1,1 @@
+This week was a slow one, as Taylor had a family emergency that required his attention. We are attempting to get some WebVR examples running in the lab headset by Tuesday next, and then we should have a makefile built to compile our own examples using the sample code included with the OSVR SDK. 
