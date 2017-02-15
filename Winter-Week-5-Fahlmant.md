@@ -1,0 +1,1 @@
+I needed to rush home for a family emergency so I didn't get as much done as I wanted. However, I finally got some examples to compile for our VR headset. Next is to start integrating OSVR into the actual Cloud Compare code base. 
