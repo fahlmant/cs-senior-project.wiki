@@ -1,0 +1,3 @@
+We're still in the process of trying to get something to compile. Things are looking up, but honestly it's still an incredibly mixed bag. Often times one solution leads to a multitude of other issues. I'm a little frustrated that it's taking this long to solve this one issue. This is nobodies fault really, I just wish that these things wer better documented. It's no wonder people don't develop for VR.
+
+-Joshua  Bowen
