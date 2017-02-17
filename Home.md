@@ -31,3 +31,5 @@ Week 3: [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-We
 Week 4: [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-Fahlmant), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-pucketta).
 
 Week 5: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-pucketta), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-Fahlmant)
+
+Week 6: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-pucketta),
