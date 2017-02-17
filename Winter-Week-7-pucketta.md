@@ -1,0 +1,3 @@
+This week we continued working to build a OpenGL demo that will run in the current hardware. Our Tech Review revisions were due this week, so much of the week was spent pouring through the documentation, correcting spelling errors, and adding current developments.
+
+Next week we will experiment with WebGL and try to get some WebVR examples working in the headset and begin putting together our presentation for Week 9.  
