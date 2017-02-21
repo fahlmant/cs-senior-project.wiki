@@ -1,0 +1,1 @@
+This week, we worked on getting an OpenGL example up and running, but most of the week was dedicated to updating the documentation, OneNote and the related topics. Next week, we will be looking at WebGL as well as Cloud Compare.4 4 
