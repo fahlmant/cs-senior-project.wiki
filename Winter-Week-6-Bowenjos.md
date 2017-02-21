@@ -1,0 +1,3 @@
+I spent this week editing and revising documents as well as updating our progress report video. We thought we finally had the issue with the OpenGL sample. It looks like this next wee we might be moving away from CloudCompare and focusing more on the WebGL potential. If we can get stuff working with that it would be fantastic. I think in general getting that working would probably be a lot easier.
+
+-Joshua Bowen
