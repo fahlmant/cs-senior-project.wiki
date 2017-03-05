@@ -1,0 +1,1 @@
+Our client decided this week to settle on using the Potree viewer which uses WebGL, and integrating WebVR with this. We started to get our environment set up to test this, along with some data. Next week, we will be working on the actually code. 
