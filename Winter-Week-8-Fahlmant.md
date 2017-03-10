@@ -1,0 +1,1 @@
+This week, we started work integrating WebVR functionality with the Potree viewer. This process is much easier than our CloudCompare endeavors. We got a small WebGL/WebVR example up and running using Three.js and examples they had on their website. The next thing to do is to hopefully enable VR in Potree, and ensure it actually works, then debug and/or add features. 
