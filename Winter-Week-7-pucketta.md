@@ -1,0 +1,1 @@
+This week we continued messing around with WebGL, and managed to get a compatible browser set up to run WebVR demos in the labs OSVR HDK. We continued trying to compile an executable of our of demo, but very little progress was made due to the lack of appropriate documentation and detailing of dependencies.
