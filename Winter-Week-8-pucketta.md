@@ -1,0 +1,3 @@
+This week, we committed to focus solely on Potree Viewer and WebVR for our project. As Potree Viewer is in active development, works on most popular internet browsers, and seems to have better performance than CloudCompare or other equivalent software, we believe it is the best choice for our project. Progress has been swift, and we were quickly able to throw together a proof-of-concept WebVR demo to show the API's potential.
+
+Next week we plan to keep working on getting a demo running in the headset itself, as well as tying Potree Viewer into the WebVR API.
