@@ -10,32 +10,32 @@ Week 4: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-
 
 Week 5: [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-5), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-5-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-5-bowenjos).
 
-Week 6: [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-6), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-6-bowenjos), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-6-pucketta).
+Week 6: [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-6), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-6-bowenjos), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-6-pucketta).
 
-Week 7: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-7).
+Week 7: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-7-bowenjos), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-7).
 
-Week 8: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-8-pucketta), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-8), [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-8-bowenjos). 
+Week 8: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-8-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Week-8), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-8-bowenjos). 
 
-Week 9: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-9-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-9-bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-9-Fahlmant).
+Week 9: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-9-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-9-bowenjos), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-9-Fahlmant).
 
-Week 10: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-10-pucketta), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-10-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-10-bowenjos).
+Week 10: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-10-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-10-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Fall-Week-10-bowenjos).
 
 ### Winter Term
 
-Week 1: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-pucketta), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-bowenjos).
+Week 1: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-1-bowenjos).
 
-Week 2: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-Bowenjos).
+Week 2: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-2-Bowenjos).
 
-Week 3: [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-3-Bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-3-Fahlmant), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-3-pucketta).
+Week 3: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-3-Bowenjos), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-3-Fahlmant), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-3-pucketta).
 
-Week 4: [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-Fahlmant), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-pucketta).
+Week 4: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-bowenjos), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-Fahlmant), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-4-pucketta).
 
-Week 5: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-pucketta), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-Fahlmant), [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-bowenjos).
+Week 5: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-5-bowenjos).
 
-Week 6: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-6-pucketta), [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-6-Bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-6-Fahlmant).
+Week 6: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-6-pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-6-Bowenjos),[Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-6-Fahlmant).
 
-Week 7: [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-Bowenjos), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-Fahlmant), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-pucketta).
+Week 7: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-Bowenjos), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-Fahlmant), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-7-pucketta).
 
-Week 8: [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-8-bowenjos), [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-8-pucketta), [Fahlmant] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-8-Fahlmant)
+Week 8: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-8-bowenjos), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-8-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-8-Fahlmant)
 
-Week 9: [Pucketta] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-9-pucketta),  [Bowenjos] (https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-9-bowenjos)
+Week 9: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-9-pucketta),  [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-9-bowenjos)
