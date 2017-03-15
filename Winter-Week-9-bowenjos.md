@@ -1,0 +1,3 @@
+I spent this week looking at the work that Taylor was doing trying to get the VR hooked up to POTree Viewer. My laptop broke on sunday at the beginning of the week and so I was pretty much out of action for the whole week until a new one arrived. I made plans with everyone to meet on saturday and work on some stuff and get everything sorted. Everything was looking positive and we hope to have at least a working version by the end of the next week
+
+-Joshua Bowen
