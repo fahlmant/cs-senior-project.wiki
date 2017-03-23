@@ -1,0 +1,1 @@
+In the final week of Winter term, we finished up our documentation for the term and recorded some additional material for our presentation. Noctilucent VR is in a good place going into Spring term, and after the break we should have a workable demo to show for our efforts. 
