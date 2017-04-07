@@ -45,3 +45,5 @@ Week 10: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-We
 Week 11: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-11-pucketta), 
 
 ### Spring Term
+
+Week 1: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Bowenjos),
