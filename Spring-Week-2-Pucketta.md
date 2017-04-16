@@ -1,0 +1,5 @@
+Matt was sick this week, so no meeting. We met with our TA to determine what we would need for the expo and what we would present. It seems that our initial plans to have a full VR demo ready at the booth for people to try were a bit premature due to health&safety regs. We will request permission to show the demo via Google Cardboard, but if that doesn't work out, we will have to make do with a video. If possible, we would still like to do a 3d panoramic video on one of the laptops we will have set up.
+
+Next week we will finish up the expo poster and get out client's approval for expo. We are near to having a working demo for our client, and plan to have something worth showing before the code freeze.
+
+The only problems this week revolve around having to scale back our expectations for expo. Without the ability to show the demo live, we will lose a lot of visual potency. Hopefully the concept will attract enough attention to make up for this.
