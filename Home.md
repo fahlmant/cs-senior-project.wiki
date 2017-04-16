@@ -42,8 +42,10 @@ Week 9: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Wee
 
 Week 10: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-10-pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Fahlmant-Winter-Week-10), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-10-Bowenjos).
 
-Week 11: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-11-pucketta), 
+Week 11: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-Week-11-pucketta).
 
 ### Spring Term
 
-Week 1: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Bowenjos), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Fahlmant)
+Week 1: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Bowenjos), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Fahlmant).
+
+Week 2: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-2-Pucketta), 
