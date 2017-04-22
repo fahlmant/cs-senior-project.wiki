@@ -49,3 +49,5 @@ Week 11: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Winter-We
 Week 1: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Bowenjos), [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-1-Fahlmant).
 
 Week 2: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-2-Pucketta), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-2-Bowenjos),
+
+Week 3: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-3-Pucketta), 
