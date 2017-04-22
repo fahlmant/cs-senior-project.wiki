@@ -1,0 +1,5 @@
+We have been working this week on the back of another codebase, a preexisting project to bring VR to potree viewer. The project works as-is, we would just need to get it working with what we have already built. By the end of the weekend we should know whether it is possible to get a working deliverable ready in time for the codefreeze on May 1st. 
+
+By Monday we will know whether we should ask for an Incomplete grade so that we can deliver a proper product to our client. Once that is determined, we need to have a talk with our instructors about our next course of action.
+
+We haven't had all that many problems crop up this week, it's just a matter of having enough time to do this project justice. If we had known week 1 of Fall that we would be using WebVR and Potree Viewer, we could have made much more headway by now. This is the nature of emergent technology, it can't be helped.
