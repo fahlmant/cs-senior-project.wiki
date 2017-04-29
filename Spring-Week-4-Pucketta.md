@@ -1,0 +1,5 @@
+Quite a few developments this week, as we finally saw some real progress. We now have a working prototype of the project. We still need to add tracking and get it working within the OSVR headset, but we now have a version of Potree Viewer that displays in stereoscopic 3D at the touch of a button. This suits our requirements as detailed in our Requirements Document, and we'll have something concrete to display for expo. 
+
+We plan to add documentation and and install readme before the code freeze hits, but our code is pretty much in its final state for this term. After the code freeze we will work on adding some features before expo.
+
+The only problems of note have been with hardware. The OSVR headset simply refuses to work in any useful way at all. We now have a Google Cardboard that should suffice for testing.
