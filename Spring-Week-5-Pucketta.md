@@ -1,0 +1,5 @@
+This week went by fairly fast, what with midterms taking up any free time we might have had. We got the code in a workable state before the code freeze hit, and I spent a good deal of time on Sunday night throwing together an install readme for OSVR. Our meeting Tuesday was concerning getting the code to work with OSVR specifically. It already works with the Google Cardboard and VR emulation plugin we've been using to test. Sadly, OSVR isn't nearly as simple to get working. Taylor is making time this weekend to try the OSVR angle, which Matt really wants to work.
+
+I plan (if I can manage it) to test our code on a Vive headset this next week. It will either work out of the box or fail completely, but it should be interesting.
+
+Our problem this week was with hardware. The OSVR HDK is a pain to setup and the OSVR Framework is a buggy mess. God willing, we can find a way to make it happy.
