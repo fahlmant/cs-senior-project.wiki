@@ -1,0 +1,5 @@
+This week was busy with midterms, so we didn't make much progress. We met with Matt and looked at and talked through a few of the issues we are having with the hardware. Our TA meeting was spent talking about the midterm and what is expected of that. 
+
+This weekend, I took some time to attempt to fix the bugs when starting the hardware. I didn't make it very far, but I did fix a few errors out of the gate. I need to spend more time this week pouring over the code and fixing it.
+
+This week, we plan to spend a lot of time making our progress report.
