@@ -1,0 +1,3 @@
+This week, I've been working on getting a fork from someome on the Potree repo integrated in our code to make the rendering work. The fork has a working stereoscopic potree version, so if that gets integrated in, it should "just work". 
+
+This weekend, I got it integrated in and working, so that at least in theory (and with a chrome WebVR emulation extension) it works. We will be testing this out on hardware this week and hopefully we can put a "done" marker on our project.  
