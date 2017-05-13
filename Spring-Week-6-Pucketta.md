@@ -1,0 +1,1 @@
+This week was mostly spent on our documentation. We recorded around thirty minutes of materiel for our presentation and wrote our midterm progress report. No progress to report on the project itself.
