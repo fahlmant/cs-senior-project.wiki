@@ -56,4 +56,5 @@ Week 4: [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Wee
 
 Week 5: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-5-Pucketta), [Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-5-Fahlmant), [Bowenjos](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-5-Bowenjos).
 
-Week 6: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-6-Pucketta), 
+Week 6: [Pucketta](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-6-Pucketta),
+[Fahlmant](https://github.com/fahlmant/cs-senior-project/wiki/Spring-Week-6-Fahlmant)
